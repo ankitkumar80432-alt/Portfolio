@@ -15,7 +15,7 @@ It showcases my projects, skills, and learning journey in web development.
 - JavaScript
 
 ## 📂 Project Structure
-- index.html
+- structure-portfolio.html
 - styling-portfolio.css
 - scripting-portfolio.js
 
